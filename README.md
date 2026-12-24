@@ -21,17 +21,32 @@ Python 後端工程師，從 MIS、DevOps 一路做到後端。現在做交易�
 
 ## 我寫系統時在意的事
 
-- 分層與權限邊界寫清楚：哪一層能 import 哪一層，由 CI 擋。
-- AI 只給建議，人來決定；呼叫 LLM 前遮罩個資、驗證回應格式、設每日花費上限。
-- 示範一定跑得起來：`docker compose up` 加上固定的示範資料，不需要付費帳號。
+- **邊界先講清楚**：哪一層能呼叫哪一層、哪個角色看得到哪些資料，寫成規則交給 CI 和程式去擋，不靠大家記得。
+- **上線後的事也算開發**：背景任務要能重試，看得到上次執行的時間、結果和失敗原因；出事時有錯誤追蹤和告警可查，不用登進機器猜。
+- **動正式環境要留退路**：改資料、搬服務之前先備份，先在測試環境演練，每一步都留下查詢結果和數字，出問題時退得回去。
+- **AI 只給建議，由人決定**：呼叫 LLM 前遮罩個資、檢查回應格式、設定花費上限。
 
 ## 技術
 
-- 後端：Python、Django、DRF、Celery、FastAPI
-- 資料：PostgreSQL、TimescaleDB、ClickHouse、MongoDB、Redis、Metabase
-- 維運：Kubernetes（EKS）、Docker、Ansible、Terraform、Nginx / OpenResty、VMware vSphere
-- 前端：htmx、Alpine.js、Tailwind / DaisyUI、Vue 3、TypeScript
-- AI：LLM 接入（結構化輸出、遮罩、花費控管）、本機模型（Ollama）、AI 協作開發
+**每天在用**
+
+- Python、Django、DRF、Celery：工作上的風控後台和業餘作品都用這套。
+- PostgreSQL、TimescaleDB、ClickHouse、MongoDB、Redis：依資料量和查詢方式選資料庫，報表跨庫組合。
+- Kubernetes（EKS）、Docker：部署、監控、處理線上事故。
+- htmx、Alpine.js：後台畫面不用前端框架。
+
+**做過完整專案**
+
+- Ansible、Terraform、VMware vSphere、iDRAC：維運時期的自動化，包成 Python SDK。
+- Vue 3 + TypeScript：XCMDB v2 的前端。
+- FastAPI：獨立的 AI 服務，含 JWT 驗證和花費上限。
+- Rust（Tauri 2）、Svelte 5：pastes 桌面 App。
+- Nginx / OpenResty：反向代理與靜態站設定。
+
+**AI**
+
+- 本機模型（Ollama），資料不離開電腦。
+- 用 AI 寫程式，需求拆解、審查和測試自己負責。
 
 ## 更早的作品
 
