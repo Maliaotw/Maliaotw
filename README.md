@@ -10,6 +10,14 @@ Python 後端工程師，從 MIS、DevOps 一路做到後端。現在做交易�
 - 依資料量混用 PostgreSQL、TimescaleDB、ClickHouse、MongoDB、Redis，跨庫報表由 Celery 排程產出，Metabase 給營運自助查詢。
 - 把服務從 EC2 搬上 EKS，負責 Kubernetes 設定、監控與事故處理。
 
+## 自架實驗室
+
+家裡一台 Mac、一台 NAS、兩台 NVIDIA GB10，撐起一個調酒資料站的內容產線：
+
+- 兩台 GB10 用 vLLM 跑開源模型，一台負責主力生成，一台當判官；另外跑 ComfyUI 生圖、Whisper 轉寫和語音合成。Mac 上的分流器看兩台的負載派工。
+- 八條產出線都走「採集 → 查證 → 判斷 → 上站 → 發佈 → 量測」：資料一律先標待查，引文要能在來源頁上逐字對到才上站；stage 先、prod 後。
+- Dagu 排程、supervisor 管常駐程式、Cloudflare Tunnel 對外、自建搜尋閘道（SearXNG），加上機器負載與產線看板；靜默失敗的事故都寫成紀錄。
+
 ## 業餘作品
 
 | 專案 | 在做什麼 | 技術 |
@@ -34,6 +42,7 @@ Python 後端工程師，從 MIS、DevOps 一路做到後端。現在做交易�
 - PostgreSQL、TimescaleDB、ClickHouse、MongoDB、Redis：依資料量和查詢方式選資料庫，報表跨庫組合。
 - Kubernetes（EKS）、Docker：部署、監控、處理線上事故。
 - htmx、Alpine.js：後台畫面不用前端框架。
+- vLLM、NVIDIA GB10：自架本機模型推論。
 
 **做過完整專案**
 
@@ -45,7 +54,6 @@ Python 後端工程師，從 MIS、DevOps 一路做到後端。現在做交易�
 
 **AI**
 
-- 本機模型（Ollama），資料不離開電腦。
 - 用 AI 寫程式，需求拆解、審查和測試自己負責。
 
 ## 更早的作品
