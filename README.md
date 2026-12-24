@@ -44,13 +44,13 @@ Python 後端工程師，從 MIS、DevOps 一路做到後端。現在做交易�
 - Django Template、htmx、Alpine.js：畫面由伺服器端模板渲染，htmx 做局部更新，Alpine.js 補小互動，不另寫前端框架。
 - vLLM、NVIDIA GB10：自架本機模型推論。
 
-**做過完整專案**
+**用過、玩過**
 
-- Ansible、Terraform、VMware vSphere、iDRAC：維運時期的自動化，包成 Python SDK。
-- Vue 3 + TypeScript：XCMDB v2 的前端。
-- FastAPI：獨立的 AI 服務，含 JWT 驗證和花費上限。
-- Rust（Tauri 2）、Svelte 5：pastes 桌面 App。
-- Nginx / OpenResty：反向代理與靜態站設定。
+- Ansible、Terraform、VMware vSphere、iDRAC：以前做維運時寫過自動化，包成幾個小 SDK。
+- Vue 3 + TypeScript：XCMDB 重寫版的前端。
+- FastAPI：作品裡獨立出來的 AI 小服務。
+- Rust（Tauri 2）、Svelte 5：自己用的剪貼簿 App。
+- Nginx / OpenResty：反向代理設定。
 
 **AI**
 
