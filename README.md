@@ -7,7 +7,7 @@ Python 後端工程師，從 MIS、DevOps 一路做到後端。現在做交易�
 交易所風控與營運後台（內部系統，程式碼不公開）：
 
 - 整合多家交易所的現貨與合約帳戶資料，做風控篩選、可疑帳戶監控、每日結算報表與資金總覽，異常交易即時推到通訊軟體。
-- 依資料量混用 PostgreSQL、TimescaleDB、ClickHouse、MongoDB、Redis，跨庫報表由 Celery 與 Airflow 排程產出，Metabase 給營運自助查詢。
+- 依資料量混用 PostgreSQL、TimescaleDB、ClickHouse、MongoDB、Redis，跨庫報表由 Celery 排程產出，Metabase 給營運自助查詢。
 - 把服務從 EC2 搬上 EKS，負責 Kubernetes 設定、監控與事故處理。
 
 ## 業餘作品
@@ -28,7 +28,7 @@ Python 後端工程師，從 MIS、DevOps 一路做到後端。現在做交易�
 ## 技術
 
 - 後端：Python、Django、DRF、Celery、FastAPI
-- 資料：PostgreSQL、TimescaleDB、ClickHouse、MongoDB、Redis、Airflow、Metabase
+- 資料：PostgreSQL、TimescaleDB、ClickHouse、MongoDB、Redis、Metabase
 - 維運：Kubernetes（EKS）、Docker、Ansible、Terraform、Nginx / OpenResty、VMware vSphere
 - 前端：htmx、Alpine.js、Tailwind / DaisyUI、Vue 3、TypeScript
 - AI：LLM 接入（結構化輸出、遮罩、花費控管）、本機模型（Ollama）、AI 協作開發
