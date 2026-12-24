@@ -18,7 +18,7 @@ Python 後端工程師，從 MIS、DevOps 一路做到後端。現在做交易�
 - 八條產出線都走「採集 → 查證 → 判斷 → 上站 → 發佈 → 量測」：資料一律先標待查，引文要能在來源頁上逐字對到才上站；stage 先、prod 後。
 - Dagu 排程、supervisor 管常駐程式、Cloudflare Tunnel 對外、自建搜尋閘道（SearXNG），加上機器負載與產線看板；靜默失敗的事故都寫成紀錄。
 
-## 業餘作品
+## 作品
 
 | 專案 | 在做什麼 | 技術 |
 | --- | --- | --- |
@@ -38,7 +38,7 @@ Python 後端工程師，從 MIS、DevOps 一路做到後端。現在做交易�
 
 **每天在用**
 
-- Python、Django、DRF、Celery：工作上的風控後台和業餘作品都用這套。
+- Python、Django、DRF、Celery：工作上的風控後台和個人作品都用這套。
 - PostgreSQL、TimescaleDB、ClickHouse、MongoDB、Redis：依資料量和查詢方式選資料庫，報表跨庫組合。
 - Kubernetes（EKS）、Docker：部署、監控、處理線上事故。
 - htmx、Alpine.js：後台畫面不用前端框架。
