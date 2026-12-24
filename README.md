@@ -1,8 +1,16 @@
 # Maliao
 
-Python 全端工程師，主力是 Django + htmx。從 MIS、DevOps 一路做到 Django 後端，現在用 AI 寫程式，自己負責審查與測試，也把 LLM 接進實際的業務流程。
+Python 後端工程師，從 MIS、DevOps 一路做到後端。現在做交易所的風控後台：接多家交易所的資料、跨資料庫出報表與告警，系統跑在 Kubernetes 上。維運出身，寫完的東西上線後也自己顧。用 AI 寫程式，審查與測試自己負責，也把 LLM 接進實際的業務流程。
 
-## 現在在做
+## 工作上
+
+交易所風控與營運後台（內部系統，程式碼不公開）：
+
+- 整合多家交易所的現貨與合約帳戶資料，做風控篩選、可疑帳戶監控、每日結算報表與資金總覽，異常交易即時推到通訊軟體。
+- 依資料量混用 PostgreSQL、TimescaleDB、ClickHouse、MongoDB、Redis，跨庫報表由 Celery 與 Airflow 排程產出，Metabase 給營運自助查詢。
+- 把服務從 EC2 搬上 EKS，負責 Kubernetes 設定、監控與事故處理。
+
+## 業餘作品
 
 | 專案 | 在做什麼 | 技術 |
 | --- | --- | --- |
@@ -19,11 +27,12 @@ Python 全端工程師，主力是 Django + htmx。從 MIS、DevOps 一路做到
 
 ## 技術
 
-- 後端：Python、Django、DRF、Celery、PostgreSQL、Redis
+- 後端：Python、Django、DRF、Celery、FastAPI
+- 資料：PostgreSQL、TimescaleDB、ClickHouse、MongoDB、Redis、Airflow、Metabase
+- 維運：Kubernetes（EKS）、Docker、Ansible、Terraform、Nginx / OpenResty、VMware vSphere
 - 前端：htmx、Alpine.js、Tailwind / DaisyUI、Vue 3、TypeScript
-- 維運：Docker、Ansible、Terraform、Nginx / OpenResty
 - AI：LLM 接入（結構化輸出、遮罩、花費控管）、本機模型（Ollama）、AI 協作開發
 
 ## 更早的作品
 
-運維時期寫的工具與 SDK：[pyesxi](https://github.com/Maliaotw/pyesxi)、[pyvsphere](https://github.com/Maliaotw/pyvsphere)、[AnsibleRunner](https://github.com/Maliaotw/AnsibleRunner)、[pyterraform](https://github.com/Maliaotw/pyterraform)。
+維運時期寫的工具與 SDK：[pyesxi](https://github.com/Maliaotw/pyesxi)、[pyvsphere](https://github.com/Maliaotw/pyvsphere)、[AnsibleRunner](https://github.com/Maliaotw/AnsibleRunner)、[pyterraform](https://github.com/Maliaotw/pyterraform)。
