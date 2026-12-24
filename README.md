@@ -41,7 +41,7 @@ Python 後端工程師，從 MIS、DevOps 一路做到後端。現在做交易�
 - Python、Django、DRF、Celery：工作上的風控後台和個人作品都用這套。
 - PostgreSQL、TimescaleDB、ClickHouse、MongoDB、Redis：依資料量和查詢方式選資料庫，報表跨庫組合。
 - Kubernetes（EKS）、Docker：部署、監控、處理線上事故。
-- htmx、Alpine.js：後台畫面不用前端框架。
+- Django Template、htmx、Alpine.js：畫面由伺服器端模板渲染，htmx 做局部更新，Alpine.js 補小互動，不另寫前端框架。
 - vLLM、NVIDIA GB10：自架本機模型推論。
 
 **做過完整專案**
