@@ -6,7 +6,7 @@ Python 全端工程師，主力是 Django + htmx。從 MIS、DevOps 一路做到
 
 | 專案 | 在做什麼 | 技術 |
 | --- | --- | --- |
-| [django-htmx-backoffice](https://github.com/Maliaotw/django-htmx-backoffice) | 虛構電商「晴木選物」的售後後台：角色權限與資料範圍、AI 分類建議（客服採用才生效）、報表與 CSV 匯入匯出。[示範站](https://django-htmx-backoffice.onrender.com/) | Django、htmx、Celery、PostgreSQL、Tailwind |
+| [django-htmx-backoffice](https://github.com/Maliaotw/django-htmx-backoffice) | 虛構電商「晴木選物」的售後後台：角色權限與資料範圍、AI 分類建議（客服採用才生效）、報表與 CSV 匯入匯出。[示範站](https://django-htmx-backoffice.onrender.com/)（閒置會休眠，首次開啟約需 1 分鐘） | Django、htmx、Celery、PostgreSQL、Tailwind |
 | [XCMDB](https://github.com/Maliaotw/XCMDB/tree/v2) | 從機房到雲端的 CMDB，從零重寫：權限是「角色 × 業務線」，採集 vCenter、iDRAC、AWS、阿里雲（全用模擬器，免費帳號就能跑） | Django + DRF、Vue 3 + TypeScript、OpenAPI |
 | [pastes](https://github.com/Maliaotw/pastes) | macOS 剪貼簿紀錄：⇧⌘V 叫出搜尋，晚上用本機 Ollama 寫日報，資料不離開電腦 | Tauri 2（Rust）、Svelte 5、SQLite FTS5 |
 | [iiiedu](https://github.com/Maliaotw/iiiedu) | 資策會課程資料分析：Excel 匯入與清洗，Highcharts 呈現趨勢 | Django、Pandas、PostgreSQL |
